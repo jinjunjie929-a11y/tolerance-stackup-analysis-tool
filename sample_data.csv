@@ -1,0 +1,5 @@
+part_name,nominal_mm,upper_deviation_mm,lower_deviation_mm,coefficient,description
+Bearing housing axial pocket depth,42.000,0.030,-0.020,1,Robot joint bearing seat depth that increases axial clearance
+Joint shaft shoulder stack length,40.850,0.020,-0.015,-1,Shaft shoulder length that consumes axial clearance
+Precision shim thickness,0.850,0.010,-0.010,-1,Shim thickness used to tune preload and clearance
+End cover locating step,0.180,0.015,-0.010,-1,End cover step height that consumes axial clearance

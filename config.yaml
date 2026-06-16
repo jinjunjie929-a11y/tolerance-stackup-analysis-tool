@@ -1,0 +1,11 @@
+analysis:
+  project_name: tolerance-stackup-analysis-tool
+  units: mm
+  required_min_clearance_mm: 0.050
+  method_notes:
+    worst_case: Sum signed minimum and maximum component contributions.
+    rss: Root-sum-square of each component half tolerance, assuming independent variation.
+
+outputs:
+  excel_file: tolerance_stackup_report.xlsx
+  plot_file: tolerance_stackup_result.png
